@@ -25,7 +25,6 @@ https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/plat
 |Release notes
 |'''What's new:'''<BR>
 This is a bugfix release for GridSite addressing the problem of proxies rendered useless by overlapping delegation operations.<BR>
-<BR>
 '''Installation and configuration:'''<BR>
 To deploy, update your installation and restart the Web-server.<BR>
 '''Known issues:'''<BR>
@@ -53,7 +52,6 @@ When upgrading from the EMI repository on Debian, mod_gridsite is not correctly 
 |Release notes
 |'''What's new:'''<BR>
 This is a bugfix release for GridSite addressing the problem of proxies rendered useless by overlapping delegation operations.<BR>
-<BR>
 '''Installation and configuration:'''<BR>
 To deploy, update your installation and restart the Web-server.<BR>
 '''Known issues:'''<BR>
