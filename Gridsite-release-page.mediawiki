@@ -1,0 +1,56 @@
+= GridSite Releases =
+
+
+== Releases in the GridSite 2.x Branch (formerly EMI-3) ==
+
+=== GridSite 2.1.0-1 ===
+
+{|
+|Date
+|7 Jun 2013
+|-
+|Tag
+|<tt>gridsite-core_R_2_1_0</tt>
+|-
+|Tests
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_1_0_1.html
+|-
+|Repository
+|
+|-
+|Release notes
+|'''What's new:'''<BR>
+<BR>
+'''Installation and configuration:'''<BR>
+<BR>
+'''Known issues:'''<BR>
+N/A
+|} 
+
+
+== Releases in the GridSite 1.7.x Branch (formerly EMI-2) ==
+
+=== GridSite 1.7.26-1 ===
+
+{|
+|Date
+|7 Jun 2013
+|-
+|Tag
+|<tt>gridsite-core_R_1_7_26</tt>
+|-
+|Tests
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_1_7_26_1.html
+|-
+|Repository
+|
+|-
+|Release notes
+|'''What's new:'''<BR>
+<BR>
+'''Installation and configuration:'''<BR>
+<BR>
+'''Known issues:'''<BR>
+N/A
+|} 
+
