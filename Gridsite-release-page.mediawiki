@@ -12,6 +12,9 @@
 |Tag
 |<tt>gridsite-core_R_2_1_0</tt>
 |-
+|Build
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/
+|-
 |Tests
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_1_0_1.html
 |-
@@ -42,6 +45,9 @@ When upgrading from the EMI repository on Debian, mod_gridsite is not correctly 
 |-
 |Tag
 |<tt>gridsite-core_R_1_7_26</tt>
+|-
+|Build
+|https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/
 |-
 |Tests
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_1_7_26_1.html
