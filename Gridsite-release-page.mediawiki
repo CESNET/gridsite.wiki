@@ -47,7 +47,11 @@ When upgrading from the EMI repository on Debian, mod_gridsite is not correctly 
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_1_7_26_1.html
 |-
 |Repository
-|
+|https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=sl6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=sl6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=sl5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=sl5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=debian6-x86_64/artifact/build.list
 |-
 |Release notes
 |'''What's new:'''<BR>
