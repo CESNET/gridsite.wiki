@@ -1,1 +1,1 @@
-Welcome to the gridsite wiki!
+[[GridSite Release Page]]
