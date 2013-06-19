@@ -25,6 +25,9 @@ https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/plat
 https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/platform=sl5-i386/artifact/build.repo<BR>
 https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/platform=debian6-x86_64/artifact/build.list
 |-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_1_0_1.txt
+|-
 |Release notes
 |'''What's new:'''<BR>
 This is a bugfix release for GridSite addressing the problem of proxies rendered useless by overlapping delegation operations.<BR>
@@ -61,6 +64,9 @@ https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-rele
 https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=sl5-x86_64/artifact/build.repo<BR>
 https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=sl5-i386/artifact/build.repo<BR>
 https://emian.zcu.cz:8443/jenkins/view/emi2-release/job/gridsite-build-emi2-release/2/platform=debian6-x86_64/artifact/build.list
+|-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_1_7_26_1.txt
 |-
 |Release notes
 |'''What's new:'''<BR>
