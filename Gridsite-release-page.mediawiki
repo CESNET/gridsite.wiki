@@ -7,23 +7,23 @@
 
 {|
 |Date
-|7 Jun 2013
+|19 Jun 2013
 |-
 |Tag
 |<tt>gridsite-core_R_2_1_0</tt>
 |-
 |Build
-|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/7/
 |-
 |Tests
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_1_0_1.html
 |-
 |Repository
-|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/platform=sl6-x86_64/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/platform=sl6-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/platform=sl5-x86_64/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/platform=sl5-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/5/platform=debian6-x86_64/artifact/build.list
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/7/platform=sl6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/7/platform=sl6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/7/platform=sl5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/7/platform=sl5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/7/platform=debian6-x86_64/artifact/build.list
 |-
 |Package List
 |http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_1_0_1.txt
