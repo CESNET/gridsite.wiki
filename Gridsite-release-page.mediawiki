@@ -34,7 +34,8 @@ This is a bugfix release for GridSite addressing a possible security issue in pr
 '''Installation and configuration:'''<BR>
 To deploy, update your installation and restart the Web-server.<BR>
 '''Known issues:'''<BR>
-When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Unistall the old module first and install the new one to work around the issue.
+When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Unistall the old module first and install the new one to work around the issue.<BR>
+Delegation IDs containing non-alphanumeric characters other than a dot, coma or underscore are rejected.
 |-
 |Bugs resolved
 |https://rt.egi.eu/rt/Ticket/Display.html?id=5331
@@ -74,7 +75,8 @@ This is a bugfix release for GridSite addressing a possible security issue in pr
 '''Installation and configuration:'''<BR>
 To deploy, update your installation and restart the Web-server.<BR>
 '''Known issues:'''<BR>
-When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Unistall the old module first and install the new one to work around the issue.
+When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Unistall the old module first and install the new one to work around the issue.<BR>
+Delegation IDs containing non-alphanumeric characters other than a dot, coma or underscore are rejected.
 |-
 |Bugs resolved
 |https://rt.egi.eu/rt/Ticket/Display.html?id=5331
