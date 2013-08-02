@@ -3,34 +3,34 @@
 
 == Releases in the GridSite 2.x Branch (formerly EMI-3) ==
 
-=== GridSite 2.1.1-1 ===
+=== GridSite 2.1.2-1 ===
 
 {|
 |Date
-|29 Jul 2013
+|2 Aug 2013
 |-
 |Tag
-|<tt>gridsite-core_R_2_1_1</tt>
+|<tt>gridsite-core_R_2_1_2</tt>
 |-
 |Build
-|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/10/
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/11/
 |-
 |Tests
-|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_1_1_1.html
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_1_2_1.html
 |-
 |Repository
-|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/10/platform=sl6-x86_64/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/10/platform=sl6-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/10/platform=sl5-x86_64/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/10/platform=sl5-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/10/platform=debian6-x86_64/artifact/build.list
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/11/platform=sl6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/11/platform=sl6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/11/platform=sl5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/11/platform=sl5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/11/platform=debian6-x86_64/artifact/build.list
 |-
 |Package List
-|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_1_1_1.txt
+|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_1_2_1.txt
 |-
 |Release notes
 |'''What's new:'''<BR>
-This is a hotfix for GridSite, allowing the previously disallowed dash character in delegation IDs. Delegation IDs containing non-alphanumeric characters other than a dot, coma, underscore or dash are rejected.<BR>
+This is a hotfix for GridSite, allowing the previously disallowed dash character in delegation IDs. Delegation IDs containing non-alphanumeric characters other than a dot, coma, underscore or dash are rejected. It also properly sets the type of proxy before calling the signing function from caNl.<BR>
 '''Installation and configuration:'''<BR>
 To deploy, update your installation and restart the Web-server.<BR>
 '''Known issues:'''<BR>
