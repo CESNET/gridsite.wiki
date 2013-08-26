@@ -3,6 +3,47 @@
 
 == Releases in the GridSite 2.x Branch (formerly EMI-3) ==
 
+=== GridSite 2.1.3-1 ===
+
+{|
+|Date
+|30 Aug 2013
+|-
+|Tag
+|<tt>gridsite-core_R_2_1_3</tt>
+|-
+|Build
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/
+|-
+|Tests
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_1_3_1.html
+|-
+|Repository
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=debian6-x86_64/artifact/build.list
+|-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_1_3_1.txt
+|-
+|Release notes
+|'''What's new:'''<BR>
+This is a hotfix for GridSite, fixing problems in proxy delegation caused by the maximum length of the certificate chain being hard-coded at nine.<BR>
+'''Installation and configuration:'''<BR>
+To deploy, update your installation and restart the Web-server.<BR>
+'''Known issues:'''<BR>
+When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Uninstall the old module first and install the new one to work around the issue.<BR>
+|-
+|Bugs resolved
+|https://github.com/CESNET/gridsite/issues/6
+|} 
+
+
+
+
+
 === GridSite 2.1.2-1 ===
 
 {|
@@ -83,6 +124,43 @@ Delegation IDs containing non-alphanumeric characters other than a dot, coma or 
 
 
 == Releases in the GridSite 1.7.x Branch (formerly EMI-2) ==
+
+=== GridSite 1.7.28-1 ===
+
+{|
+|Date
+|30 Aug 2013
+|-
+|Tag
+|<tt>gridsite-core_R_1_7_28</tt>
+|-
+|Build
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/
+|-
+|Tests
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_1_7_28_1.html
+|-
+|Repository
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=sl5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/platform=debian6-x86_64/artifact/build.list
+|-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_1_7_28_1.txt
+|-
+|Release notes
+|'''What's new:'''<BR>
+This is a hotfix for GridSite, fixing problems in proxy delegation caused by the maximum length of the certificate chain being hard-coded at nine.<BR>
+'''Installation and configuration:'''<BR>
+To deploy, update your installation and restart the Web-server.<BR>
+'''Known issues:'''<BR>
+When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Uninstall the old module first and install the new one to work around the issue.<BR>
+|-
+|Bugs resolved
+|https://github.com/CESNET/gridsite/issues/6
+|} 
 
 
 === GridSite 1.7.27-1 ===
