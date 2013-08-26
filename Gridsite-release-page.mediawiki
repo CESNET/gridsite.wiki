@@ -1,5 +1,6 @@
 = GridSite Releases =
 
+This is a release page for GridSite after the discontinuation of the EMI project. '''Previous''' releases were covered at the EGEE/EMI [https://twiki.cern.ch/twiki/bin/view/EGEE/SA3Testing#GridSite QA&nbsp;page].
 
 == Releases in the GridSite 2.x Branch (formerly EMI-3) ==
 
