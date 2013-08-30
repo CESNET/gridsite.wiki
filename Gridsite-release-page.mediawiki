@@ -14,7 +14,7 @@ This is a release page for GridSite after the discontinuation of the EMI project
 |<tt>gridsite-core_R_2_1_3</tt>
 |-
 |Build
-|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/13/
 |-
 |Tests
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_1_3_1.html
@@ -136,7 +136,7 @@ Delegation IDs containing non-alphanumeric characters other than a dot, coma or 
 |<tt>gridsite-core_R_1_7_28</tt>
 |-
 |Build
-|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/X/
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-emi2-release/4/
 |-
 |Tests
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_1_7_28_1.html
