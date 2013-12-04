@@ -14,7 +14,8 @@ This is a release page for GridSite after the discontinuation of the EMI project
 |<tt>gridsite-core_R_2_2_0</tt>
 |-
 |Build
-|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/14/
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/14/<br/>
+Alternative link: http://belos.zcu.cz/jenkins/gridsite-build-release/14/
 |-
 |Tests
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_2_0_1.html
