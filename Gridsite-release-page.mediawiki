@@ -14,8 +14,7 @@ This is a release page for GridSite after the discontinuation of the EMI project
 |<tt>gridsite-core_R_2_2_1</tt>
 |-
 |Build
-|main: https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/<br/>
-gridsite-compat1.7: https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-compat-build-release/2/
+|main: https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/
 |-
 |Tests
 |http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_2_1_1.html
@@ -26,17 +25,10 @@ https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/pla
 https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=sl6-i386/artifact/build.repo<BR>
 https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=sl5-x86_64/artifact/build.repo<BR>
 https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=sl5-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=debian6-x86_64/artifact/build.list<BR>
-<BR>
-gridsite-compat1.7:<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-compat-build-release/2/platform=sl5-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-compat-build-release/2/platform=sl5-x86_64/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-compat-build-release/2/platform=sl6-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-compat-build-release/2/platform=sl6-x86_64/artifact/build.repo
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=debian6-x86_64/artifact/build.list
 |-
 |Package List
-|main: http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_2_1_1.txt<br/>
-gridsite-compat1.7: http://scientific.zcu.cz/scatter/reports/list-gridsite-compat1.7_R_1_2_19.txt
+|main: http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_2_1_1.txt
 |-
 |Release notes
 |'''What's new:'''<BR>
