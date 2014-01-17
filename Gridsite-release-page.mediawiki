@@ -21,11 +21,11 @@ This is a release page for GridSite after the discontinuation of the EMI project
 |-
 |Repository
 |main:<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=sl6-x86_64/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=sl6-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=sl5-x86_64/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=sl5-i386/artifact/build.repo<BR>
-https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/15/platform=debian6-x86_64/artifact/build.list
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/16/platform=sl6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/16/platform=sl6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/16/platform=sl5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/16/platform=sl5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/16/platform=debian6-x86_64/artifact/build.list
 |-
 |Package List
 |main: http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_2_1_1.txt
