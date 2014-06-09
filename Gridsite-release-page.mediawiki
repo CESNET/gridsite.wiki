@@ -4,6 +4,10 @@ This is a release page for GridSite after the discontinuation of the EMI project
 
 == Releases in the GridSite 2.x Branch (formerly EMI-3) ==
 
+=== GridSite 2.2.4-1 ===
+
+'''Info in preparation'''
+
 === GridSite 2.2.3-1 ===
 
 {|
