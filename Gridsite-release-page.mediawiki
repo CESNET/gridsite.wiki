@@ -4,6 +4,48 @@ This is a release page for GridSite after the discontinuation of the EMI project
 
 == Releases in the GridSite 2.x Branch (formerly EMI-3) ==
 
+=== GridSite 2.3.2-1 ===
+
+{|
+|Date
+|16 Aug 2016
+|-
+|Tag
+|<tt>gridsite-core_R_2_3_2</tt>
+|-
+|Build
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/
+|-
+|Tests
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_3_2_1.html
+|-
+|Repository
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/platform=sl6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/platform=sl6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/platform=sl5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/platform=sl5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/platform=epel-7-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/platform=debian7-x86_64/artifact/build.list<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/platform=debian8-x86_64/artifact/build.list
+|-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_3_2_1.txt
+|-
+|Release notes
+|'''What's new:'''<BR>
+This is a feature release introducing several features requested mostly for use in federated cloud scenarios. The new features are:<BR>
+- A new GRST_VOMS_FQANS variable
+- Support for checking and parsing robot certificates
+'''Installation and configuration:'''<BR>
+To deploy, update your installation and restart the Web-server.<BR>
+'''Known issues:'''<BR>
+When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Uninstall the old module first and install the new one to work around the issue.<BR>
+|-
+|Bugs resolved
+|
+|} 
+
+
 === GridSite 2.2.6-1 ===
 
 {|
