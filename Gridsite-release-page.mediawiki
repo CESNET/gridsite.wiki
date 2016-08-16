@@ -34,8 +34,9 @@ https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/31/pla
 |Release notes
 |'''What's new:'''<BR>
 This is a feature release introducing several features requested mostly for use in federated cloud scenarios. The new features are:<BR>
-- A new GRST_VOMS_FQANS variable
-- Support for checking and parsing robot certificates
+* A new GRST_VOMS_FQANS variable
+* Support for checking and parsing robot certificates
+Bug fixes are also present in this release.
 '''Installation and configuration:'''<BR>
 To deploy, update your installation and restart the Web-server.<BR>
 '''Known issues:'''<BR>
