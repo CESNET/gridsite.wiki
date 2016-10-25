@@ -4,6 +4,48 @@ This is a release page for GridSite after the discontinuation of the EMI project
 
 == Releases in the GridSite 2.x Branch (formerly EMI-3) ==
 
+=== GridSite 2.3.3-1 ===
+
+{|
+|Date
+|25 Oct 2016
+|-
+|Tag
+|<tt>gridsite-core_R_2_3_3</tt>
+|-
+|Build
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/
+|-
+|Tests
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_3_3_1.html
+|-
+|Repository
+|https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=debian-7-x86_64/artifact/build.list
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=debian-8-x86_64/artifact/build.list
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=epel-5-i386/artifact/build.repo
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=epel-5-x86_64/artifact/build.repo
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=epel-6-i386/artifact/build.repo
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=epel-6-x86_64/artifact/build.repo
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=epel-7-x86_64/artifact/build.repo
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=ubuntu-12-x86_64/artifact/build.list
+https://emian.zcu.cz:8443/jenkins/view/release/job/gridsite-build-release/32/platform=ubuntu-14-x86_64/artifact/build.list
+|-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-gridsite_R_2_3_3_1.txt
+|-
+|Release notes
+|'''What's new:'''<BR>
+This is a bugfix release addressing erroneous counter incrementation with Robot proxy certificates.<BR>
+'''Installation and configuration:'''<BR>
+To deploy, update your installation and restart the Web-server.<BR>
+'''Known issues:'''<BR>
+When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Uninstall the old module first and install the new one to work around the issue.<BR>
+|-
+|Bugs resolved
+|https://ggus.eu/index.php?mode=ticket_info&ticket_id=124499
+|} 
+
+
 === GridSite 2.3.2-1 ===
 
 {|
