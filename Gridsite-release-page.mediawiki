@@ -8,7 +8,7 @@ This is a release page for GridSite after the discontinuation of the EMI project
 
 {|
 |Date
-|25 Oct 2016
+|26 Oct 2016
 |-
 |Tag
 |<tt>gridsite-core_R_2_3_3</tt>
