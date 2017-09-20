@@ -22,7 +22,6 @@ This is a release page for GridSite after the discontinuation of the EMI project
 |Repository
 |https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/18/platform=debian-8-x86_64/artifact/build.list<br>
 https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/18/platform=debian-9-x86_64/artifact/build.list<br>
-https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/18/platform=debian-9-x86_64/artifact/build.list<br>
 https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/18/platform=epel-6-x86_64/artifact/build.repo<br>
 https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/18/platform=epel-7-x86_64/artifact/build.repo<br>
 https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/18/platform=ubuntu-14-x86_64/artifact/build.list<br>
