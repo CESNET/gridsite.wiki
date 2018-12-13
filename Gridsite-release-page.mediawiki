@@ -39,8 +39,8 @@ To deploy, update your installation and restart the Web-server.<BR>
 When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Uninstall the old module first and install the new one to work around the issue.<BR>
 |-
 |Bugs resolved
-|https://github.com/CESNET/gridsite/pull/33
-|https://github.com/CESNET/gridsite/issues/37
+|https://github.com/CESNET/gridsite/pull/33<br>
+https://github.com/CESNET/gridsite/issues/37
 |} 
 
 === GridSite 2.3.4 ===
