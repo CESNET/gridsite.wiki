@@ -13,6 +13,9 @@ This is a release page for GridSite after the discontinuation of the EMI project
 |Tag
 |<tt>gridsite-core_R_2_3_5</tt>
 |-
+|Source
+|https://emian.zcu.cz/job/gridsite/job/sources-ssl1.0/28/artifact/gridsite-2.3.5.src.tar.gz
+|-
 |Build
 |https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/
 |-
@@ -51,6 +54,9 @@ https://github.com/CESNET/gridsite/issues/37
 |-
 |Tag
 |<tt>gridsite-core_R_2_3_4</tt>
+|-
+|Source
+|https://emian.zcu.cz/job/gridsite/job/sources-ssl1.0/17/artifact/gridsite-2.3.4.src.tar.gz
 |-
 |Build
 |https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/18/
