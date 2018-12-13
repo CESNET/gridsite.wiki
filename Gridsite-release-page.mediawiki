@@ -4,6 +4,45 @@ This is a release page for GridSite after the discontinuation of the EMI project
 
 == Releases in the GridSite 2.x Branch (formerly EMI-3) ==
 
+=== GridSite 2.3.5 ===
+
+{|
+|Date
+|13 Dec 2018
+|-
+|Tag
+|<tt>gridsite-core_R_2_3_5</tt>
+|-
+|Build
+|https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/
+|-
+|Tests
+|WIP
+|-
+|Repository
+|https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/platform=debian-8-x86_64/artifact/build.list<br>
+https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/platform=debian-9-x86_64/artifact/build.list<br>
+https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/platform=epel-6-x86_64/artifact/build.repo<br>
+https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/platform=epel-7-x86_64/artifact/build.repo<br>
+https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/platform=ubuntu-14-x86_64/artifact/build.list<br>
+https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/platform=ubuntu-16-x86_64/artifact/build.list<br>
+|-
+|Package List
+|
+|-
+|Release notes
+|'''What's new:'''<BR>
+This is a bugfix release addressing formatting and warning fixes. RPM packaging were updated to provide CGI scripts at the same location as native Fedora/EPEL packaging. Project URL has been updated.<BR>
+'''Installation and configuration:'''<BR>
+To deploy, update your installation and restart the Web-server.<BR>
+'''Known issues:'''<BR>
+When upgrading from the EMI repository on Debian, mod_gridsite is not correctly replaced. Uninstall the old module first and install the new one to work around the issue.<BR>
+|-
+|Bugs resolved
+|https://github.com/CESNET/gridsite/pull/33
+|https://github.com/CESNET/gridsite/issues/37
+|} 
+
 === GridSite 2.3.4 ===
 
 {|
