@@ -20,7 +20,7 @@ This is a release page for GridSite after the discontinuation of the EMI project
 |https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/
 |-
 |Tests
-|WIP
+|http://scientific.zcu.cz/scatter/reports/report-gridsite_R_2_3_5.html
 |-
 |Repository
 |https://emian.zcu.cz/job/gridsite/job/build-ssl1.0/38/platform=debian-8-x86_64/artifact/build.list<br>
